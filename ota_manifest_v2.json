@@ -1,0 +1,12 @@
+{
+  "files": {
+    "line_calendar.json": "80c4c2c39eaf18d4b999f6278c67ceb1814952d0e1fa67f4705d5bf3484cb60d",
+    "metro_stops.json": "bd0c68cba4e5186691003576986f44a30c1de896dffa538aaf2a79124fe0f6e9",
+    "network_edges.json.gz": "5c7d281af2c9c29f680aef2157381aedd640247e2a7c1d321ef4d11f18f1e706",
+    "segment_profiles.wprof": "6be042fda28ce0001753a74a75a35ba71714e50a8d6b2244e00ac9ce480a0621",
+    "stop_lines.json": "de87ef1f4350722196f2fd1065659cd7c30715528872f791ff21f45f5b21af50",
+    "stops.json": "d8528e45341f51a29e32ca5e504ae422d3758942a8e3c9475808802db8fa1425",
+    "terminal_layovers.json": "314d18f8ee69b22e4954dde6c0314abedfef8d5a66c6b7fafbfb5097b810f64f"
+  },
+  "version": "2027.01.02.0420"
+}
